@@ -67,5 +67,5 @@ Mẫu bao bì của thuốc trị viêm họng
 - Nên để thuận tiện cho quý bệnh nhân ở các tỉnh thành khác nhà thuốc sẽ nhờ dịch vụ vận chuyển bên thứ 3: Qua bưu điện, qua chành xe…
 . Qua bưu điện có 2 cách: 1 là khách hàng chuyền tiền trước, 2 là bưu điện giao hàng thu tiền ( khách hàng trả thêm phí COD)
 ## THÔNG TIN LIÊN HỆ NHÀ THUỐC:
-- Để biết thêm thông tin nhà thuốc  [đông y đỗ thái nam](http://dongydothainam.com/thuoc-tri-viem-mui-dong-y-do-thai-nam/)quý khách vui lòng truy cập web site chính của nhà thuốc để biết rõ từng loại thảo dược đang bán và lưu hành trên thị trường bên dưới. Cần tư vấn từ xa, nhất là các khách hàng ngoài khu vực chi nhánh vui lòng liên hệ Hotline tư vấn từ  08 – 20 h mỗi ngày trừ ngày lễ tết.
+- Để biết thêm thông tin nhà thuốc  [đông y đỗ thái nam](http://dongydothainam.com/thuoc-tri-viem-mui-dong-y-do-thai-nam/) quý khách vui lòng truy cập web site chính của nhà thuốc để biết rõ từng loại thảo dược đang bán và lưu hành trên thị trường bên dưới. Cần tư vấn từ xa, nhất là các khách hàng ngoài khu vực chi nhánh vui lòng liên hệ Hotline tư vấn từ  08 – 20 h mỗi ngày trừ ngày lễ tết.
 ![địa chỉ nơi ở của lương y đỗ thái nam](http://dongydothainam.com/wp-content/uploads/2017/11/diachi.jpg)
