@@ -29,7 +29,7 @@ c) Bài thuốc điều trị đau bao tử dạ dày:
 Mẫu đóng gói thuốc điều trị đau bao tử
 ![thuốc bao tử hoàng của lương y đỗ thái nam](https://media.licdn.com/mpr/mpr/AAIA_wDGAAAAAQAAAAAAAA2EAAAAJDA3Njk4MmJkLThiOTctNDJlZC1iNzQ4LTk2ODZiZmU4Yjc3NA.jpg)
 d) Thuốc Ông Gìa chống gậy:
-- Còn gọi là thuốc bình phục Hồi Xuân Hoàn do nhà thuốc [https://www.facebook.com/dongygiatruyendothainam/](đông y gia truyền đỗ thái nam) bào chế với công dụng chính giúp: hồi phục sức khỏe cho người gầy yếu, bổ máu, hỗ trợ người bị đau khớp giúp giảm đau nhứt, bổ tim và tăng cường chức năng thận.
+- Còn gọi là thuốc bình phục Hồi Xuân Hoàn do nhà thuốc [đông y gia truyền đỗ thái nam](https://www.facebook.com/dongygiatruyendothainam/) bào chế với công dụng chính giúp: hồi phục sức khỏe cho người gầy yếu, bổ máu, hỗ trợ người bị đau khớp giúp giảm đau nhứt, bổ tim và tăng cường chức năng thận.
 - Gía niêm yết: 5.000 đ/gói
 Mẫu thuốc Hồi Xuân Hoàn Đỗ Thái Nam
 ![thuốc hồi xuân hoàn lương y đỗ thái nam](https://media.licdn.com/mpr/mpr/AAIA_wDGAAAAAQAAAAAAAAriAAAAJDI0NDRjODEwLTk1MTgtNDZlOC1iM2M0LTA0NzhkOWZmMjJlZA.jpg)
