@@ -21,6 +21,7 @@ Bao bì thuốc Viêm thấp khớp
 - Gía bán niêm yết tại quầy: 4.000 đ / gói
 - Khách hàng có thể liên hệ trực tiếp để nhận được mức giá này.
 Mẫu bao bì thuốc trị viêm mũi xoang
+
 ![thuốc trị viêm xoang mũi lương y đỗ thái nam](http://dongydothainam.com/wp-content/uploads/2016/05/bao-bi-mau-thuoc-tri-viem-mui-do-thai-nam.jpg)
 
 ### c) Bài thuốc điều trị đau bao tử dạ dày:
