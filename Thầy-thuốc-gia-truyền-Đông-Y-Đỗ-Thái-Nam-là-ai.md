@@ -32,8 +32,7 @@ Mẫu đóng gói thuốc điều trị đau bao tử
 - Còn gọi là thuốc bình phục Hồi Xuân Hoàn do thầy Đỗ Thái Nam bào chế với công dụng chính giúp: hồi phục sức khỏe cho người gầy yếu, bổ máu, hỗ trợ người bị đau khớp giúp giảm đau nhứt, bổ tim và tăng cường chức năng thận.
 - Gía niêm yết: 5.000 đ/gói
 Mẫu thuốc Hồi Xuân Hoàn Đỗ Thái Nam
-![hồi xuân hoàn lương y đỗ thái nam](http://dongydothainam.com/wp-content/uploads/2017/11/thao-duoc-hoi-xuan-hoan-do-thai-nam.jpg)
-
+![thuốc hồi xuân hoàn lương y đỗ thái nam](https://media.licdn.com/mpr/mpr/AAIA_wDGAAAAAQAAAAAAAAriAAAAJDI0NDRjODEwLTk1MTgtNDZlOC1iM2M0LTA0NzhkOWZmMjJlZA.jpg)
 ### e) Thuốc điều trị bệnh viêm họng:
 - Bài thuốc ra đời từ việc rất nhiều người bệnh bị viêm đau họng quanh năm được Đông Y Đỗ Thái Nam bào chế ra với công năng chính: bệnh viêm họng cấp và mãn tính, trị nứu răng săng đau, ngăn ngừa viêm họng viêm amidal tái phát.
 - Gía niêm yết: 5.000 đ/gói
