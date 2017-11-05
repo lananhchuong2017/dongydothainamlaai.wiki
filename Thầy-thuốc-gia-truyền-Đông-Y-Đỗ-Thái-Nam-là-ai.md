@@ -8,7 +8,7 @@
 - Năm 2017: lọt top 30 sản phẩn tiêu biểu trong tỉnh.
 ![danh hiệu top 100 sản phẩm dẫn đầu của đông y đỗ thái nam](http://dongydothainam.com/wp-content/uploads/2010/06/top-100-thuonghieu-manh-do-thai-nam.jpg)
 ## 1) CÁC BÀI THUỐC DO THẦY BÀO CHẾ:
-Cũng có nhiều câu truyện và lời nói vui từ người bệnh: đông y Đỗ Thái Nam là ai tôi chưa gặp và cũng mới nghe người thân giới thiệu nhưng khi đã dùng thuốc điều trị khỏi bệnh là tôi vui rồi và nhất định phải mách cho bạn bè biết mà phòng chữa bệnh theo những hướng dẫn kèm theo trong từng gói thuốc của nhà thuốc Đông Y Đỗ Thái Nam đính kèm. Hiện nay nhà thuốc đang bán và phân phối các bài thuốc chính trên 64 tỉnh thành được khách hàng, người bệnh tin dùng như:
+Cũng có nhiều câu truyện và lời nói vui từ người bệnh: đông y Đỗ Thái Nam là ai tôi chưa gặp và cũng mới nghe người thân giới thiệu nhưng khi đã dùng thuốc điều trị khỏi bệnh là tôi vui rồi và nhất định phải mách cho bạn bè biết mà phòng chữa bệnh theo những hướng dẫn kèm theo trong từng gói thuốc của nhà thuốc Đông Y gia truyền Đỗ Thái Nam đính kèm. Hiện nay nhà thuốc đang bán và phân phối các bài thuốc chính trên 64 tỉnh thành được khách hàng, người bệnh tin dùng như:
 ### a) Bài thuốc hỗ trợ điều trị viêm thấp khớp:
 - Công năng chính của thuốc giúp hỗ trợ nhứt mỏi đau lưng, chân tây tê, viêm thấp khớp, tọa sống, đau thận, hỗ trợ giúp người bệnh ăn ngon hơn.
 - Gía bán hiện nay: 5000đ / gói loại 10 viên và 20 viên 1 gói
@@ -29,7 +29,7 @@ Mẫu bao bì thuốc trị viêm mũi xoang
 Mẫu đóng gói thuốc điều trị đau bao tử
 ![thuốc bao tử hoàng của lương y đỗ thái nam](https://media.licdn.com/mpr/mpr/AAIA_wDGAAAAAQAAAAAAAA2EAAAAJDA3Njk4MmJkLThiOTctNDJlZC1iNzQ4LTk2ODZiZmU4Yjc3NA.jpg)
 ### d) Thuốc Ông Gìa chống gậy:
-- Còn gọi là thuốc bình phục Hồi Xuân Hoàn do thầy Đỗ Thái Nam bào chế với công dụng chính giúp: hồi phục sức khỏe cho người gầy yếu, bổ máu, hỗ trợ người bị đau khớp giúp giảm đau nhứt, bổ tim và tăng cường chức năng thận.
+- Còn gọi là thuốc bình phục Hồi Xuân Hoàn do nhà thuốc [https://www.facebook.com/dongygiatruyendothainam/](đông y gia truyền đỗ thái nam) bào chế với công dụng chính giúp: hồi phục sức khỏe cho người gầy yếu, bổ máu, hỗ trợ người bị đau khớp giúp giảm đau nhứt, bổ tim và tăng cường chức năng thận.
 - Gía niêm yết: 5.000 đ/gói
 Mẫu thuốc Hồi Xuân Hoàn Đỗ Thái Nam
 ![thuốc hồi xuân hoàn lương y đỗ thái nam](https://media.licdn.com/mpr/mpr/AAIA_wDGAAAAAQAAAAAAAAriAAAAJDI0NDRjODEwLTk1MTgtNDZlOC1iM2M0LTA0NzhkOWZmMjJlZA.jpg)
@@ -66,5 +66,5 @@ Mẫu bao bì của thuốc trị viêm họng
 - Nên để thuận tiện cho quý bệnh nhân ở các tỉnh thành khác nhà thuốc sẽ nhờ dịch vụ vận chuyển bên thứ 3: Qua bưu điện, qua chành xe…
 . Qua bưu điện có 2 cách: 1 là khách hàng chuyền tiền trước, 2 là bưu điện giao hàng thu tiền ( khách hàng trả thêm phí COD)
 ## THÔNG TIN LIÊN HỆ NHÀ THUỐC:
-- Để biết thêm thông tin nhà thuốc Đông Y gia truyền Đỗ Thái Nam quý khách vui lòng truy cập web site chính của nhà thuốc để biết rõ từng loại thảo dược đang bán và lưu hành trên thị trường bên dưới. Cần tư vấn từ xa, nhất là các khách hàng ngoài khu vực chi nhánh vui lòng liên hệ Hotline tư vấn từ  08 – 20 h mỗi ngày trừ ngày lễ tết.
+- Để biết thêm thông tin nhà thuốc [http://dongydothainam.com/thuoc-tri-viem-mui-dong-y-do-thai-nam/](đông y đỗ thái nam) quý khách vui lòng truy cập web site chính của nhà thuốc để biết rõ từng loại thảo dược đang bán và lưu hành trên thị trường bên dưới. Cần tư vấn từ xa, nhất là các khách hàng ngoài khu vực chi nhánh vui lòng liên hệ Hotline tư vấn từ  08 – 20 h mỗi ngày trừ ngày lễ tết.
 ![địa chỉ nơi ở của lương y đỗ thái nam](http://dongydothainam.com/wp-content/uploads/2017/11/diachi.jpg)
