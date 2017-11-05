@@ -1,7 +1,7 @@
  ![địa chỉ nhà thuốc lương y đỗ thái nam](http://dongydothainam.com/wp-content/uploads/2017/11/HOTLINE.jpg)
 
 - Đến với tỉnh An Giang từ bất kỳ quận huyện nào trong tỉnh hỏi đến thương hiệu thầy Đông Y Đỗ Thái Nam là ai thì sẽ được chỉ dẫn xuống huyện Chợ Mới tỉnh An Giang, nơi mà thầy thuốc đặt cơ sở sản xuất và điều trị các bệnh về bao tử, viêm xoang, viêm mũi dị ứng, Hồi Xuân Hoàn, hỗ trợ điều trị bệnh viêm khớp cấp và mãn tính...từ những năm 1975.
-- Thường những bệnh nhân đã sử dụng thuốc do thầy Nam bào chế đã khỏi, nhất là người sống tại khu vực miền Bắc, Miền Trung.. đều giới thiệu lại cho người thân quen bài thuốc gia truyền lâu đời của thầy Nam để lại.
+- Thường những bệnh nhân đã sử dụng thuốc do [nhà thuốc Đông y Đỗ Thái Nam](https://www.linkedin.com/pulse/nha-thuoc-gia-truyen-dong-y-do-thai-nam-chuong-lan-anh/?published=t) bào chế đã khỏi, nhất là người sống tại khu vực miền Bắc, Miền Trung.. đều giới thiệu lại cho người thân quen bài thuốc gia truyền lâu đời của thầy Nam để lại.
 
 - Qua máy chục năm điều trị bệnh thì trong năm 2016 và 2017, lien tiếp 2 năm nhà thuốc Đông Y Đỗ Thái Nam đạt 2 danh hiệu lớn về sản phẩm chất lượng, góp phần cũng cố niềm tin của người tiêu dùng.
 - Năm 2016: đạt top 100 sản phẩm chất lượng dẫn đầu.
