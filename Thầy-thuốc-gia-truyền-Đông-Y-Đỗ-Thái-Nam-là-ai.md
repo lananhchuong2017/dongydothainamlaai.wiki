@@ -14,7 +14,7 @@ a) Bài thuốc hỗ trợ điều trị viêm thấp khớp:
 - Gía bán hiện nay: 5000đ / gói loại 10 viên và 20 viên 1 gói
 - Gía bán có thể thay đổi khác nhau giữa các đại lý của nhà thuốc.
 Bao bì thuốc Viêm thấp khớp
-![thuốc viêm thấp khớp lương y đỗ thái nam](http://dongydothainam.com/wp-content/uploads/2010/07/bao-bi-viem-thap-khop-do-thai-nam.jpg)
+![thuốc viêm  thấp khớp lương y đỗ thái nam](https://media.licdn.com/mpr/mpr/AAIA_wDGAAAAAQAAAAAAAAoQAAAAJGYzMmViNTFkLTA2ZGEtNDc5ZS05NDI4LTFjNmE4Yzc3ZjI0OQ.jpg)
 
 b) Bài thuốc trị viêm mũi xoang, viêm mũi dị ứng.
 - Gíup chữa trị và bình phục các triệu chứng do viêm xoang và viêm mũi dị ứng: nhứt đầu, tiêu viêm, chảy dịch trong hoặc xanh vàng, ngứa mũi, nghẹt mụi, ắc xì liên tục lên đến hơn 3 cái 1 lần…
