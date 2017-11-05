@@ -39,7 +39,7 @@ Mẫu thuốc Hồi Xuân Hoàn Đỗ Thái Nam
 Mẫu bao bì của thuốc trị viêm họng
 ![trị viêm họng lương y đỗ thái nam](http://dongydothainam.com/wp-content/uploads/2016/07/bao-bi-thuoc-tri-viem-hong.jpg)
 ## 2) GIỚI THIỆU LỊCH SỬ HÌNH THÀNH NHÀ THUỐC:
-- Bắt nguồn từ tu sĩ tu hành tại tư gia rồi nghiên cứu thêm về thảo dược cho bà con nghèo tại tỉnh nhà An Giang, cho đến hiện nay nhà thuốc gia truyền Đỗ Thái Nam vẫn còn làm từ thiện giúp đỡ những người nghèo bằng việc:
+- Bắt nguồn từ tu sĩ tu hành tại tư gia rồi nghiên cứu thêm về thảo dược cho bà con nghèo tại tỉnh nhà An Giang, cho đến hiện nay nhà thuốc gia truyền Đông Y Đỗ Thái Nam vẫn còn làm từ thiện giúp đỡ những người nghèo bằng việc:
 . Bán giá từ thiện cho các chùa để thuốc đến tay người bệnh rộng rãi.
 . Tặng chùa những mẻ thuốc mới do cơ sở sản xuất để nhà chùa phát đến tận tay người bệnh.
 . Gây quỹ giảm giá bán thuốc cho những người hành hương cúng chùa
