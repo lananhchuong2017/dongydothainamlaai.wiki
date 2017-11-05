@@ -1,0 +1,1 @@
+Hiện bệnh viêm họng uống thuốc sẽ khỏi, trong thời gian uống thuốc và sau khi bình phục thì nhà thuốc gia truyền Đông Y Đỗ Thái Nam khuyên và hướng dẫn người bệnh cần tuân thủ các 
