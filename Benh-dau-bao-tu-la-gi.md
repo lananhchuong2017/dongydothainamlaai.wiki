@@ -1,0 +1,1 @@
+Bệnh đau bao từ dạ dày do nhiều nguyên  nhân gây bệnh.
