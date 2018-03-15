@@ -1,7 +1,7 @@
  ![địa chỉ nhà thuốc lương y đỗ thái nam](http://dongydothainam.com/wp-content/uploads/2017/11/HOTLINE.jpg)
 
 - Đến với tỉnh An Giang từ bất kỳ quận huyện nào trong tỉnh hỏi đến thương hiệu thầy Đông Y Đỗ Thái Nam là ai thì sẽ được chỉ dẫn xuống huyện Chợ Mới tỉnh An Giang, nơi mà thầy thuốc đặt cơ sở sản xuất và điều trị các bệnh về bao tử, viêm xoang, viêm mũi dị ứng, Hồi Xuân Hoàn, hỗ trợ điều trị bệnh viêm khớp cấp và mãn tính...từ những năm 1975.
-- Thường những bệnh nhân đã sử dụng thuốc do [nhà thuốc Đông y Đỗ Thái Nam](https://www.linkedin.com/pulse/nha-thuoc-gia-truyen-dong-y-do-thai-nam-chuong-lan-anh/?published=t) bào chế đã khỏi, nhất là người sống tại khu vực miền Bắc, Miền Trung.. đều giới thiệu lại cho người thân quen bài thuốc gia truyền lâu đời của thầy Nam để lại.
+- Thường những bệnh nhân đã sử dụng thuốc do [luong y do thai nam](https://medium.com/@luongydothainam/luong-y-do-thai-nam-f57795333b09) bào chế đã khỏi, nhất là người sống tại khu vực miền Bắc, Miền Trung.. đều giới thiệu lại cho người thân quen bài thuốc gia truyền lâu đời của thầy Nam để lại.
 
 - Qua máy chục năm điều trị bệnh thì trong năm 2016 và 2017, lien tiếp 2 năm nhà thuốc Đông Y Đỗ Thái Nam đạt 2 danh hiệu lớn về sản phẩm chất lượng, góp phần cũng cố niềm tin của người tiêu dùng.
 - Năm 2016: đạt top 100 sản phẩm chất lượng dẫn đầu.
@@ -67,5 +67,5 @@ Mẫu bao bì của thuốc trị viêm họng
 - Nên để thuận tiện cho quý bệnh nhân ở các tỉnh thành khác nhà thuốc sẽ nhờ dịch vụ vận chuyển bên thứ 3: Qua bưu điện, qua chành xe…
 . Qua bưu điện có 2 cách: 1 là khách hàng chuyền tiền trước, 2 là bưu điện giao hàng thu tiền ( khách hàng trả thêm phí COD)
 ## THÔNG TIN LIÊN HỆ NHÀ THUỐC:
-- Để biết thêm thông tin nhà thuốc  [đông y đỗ thái nam](http://dongydothainam.com/thuoc-tri-viem-mui-dong-y-do-thai-nam/) quý khách vui lòng truy cập web site chính của nhà thuốc để biết rõ từng loại thảo dược đang bán và lưu hành trên thị trường bên dưới. Cần tư vấn từ xa, nhất là các khách hàng ngoài khu vực chi nhánh vui lòng liên hệ Hotline tư vấn từ  08 – 20 h mỗi ngày trừ ngày lễ tết.
+- Để biết thêm thông tin nhà thuốc [http://dongydothainam.com/](đông y đỗ thái nam) quý khách vui lòng truy cập web site chính của nhà thuốc để biết rõ từng loại thảo dược đang bán và lưu hành trên thị trường bên dưới. Cần tư vấn từ xa, nhất là các khách hàng ngoài khu vực chi nhánh vui lòng liên hệ Hotline tư vấn từ  08 – 20 h mỗi ngày trừ ngày lễ tết.
 ![địa chỉ nơi ở của lương y đỗ thái nam](http://dongydothainam.com/wp-content/uploads/2017/11/diachi.jpg)
