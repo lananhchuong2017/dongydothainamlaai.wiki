@@ -1,5 +1,3 @@
- ![địa chỉ nhà thuốc lương y đỗ thái nam](http://dongydothainam.com/wp-content/uploads/2017/11/HOTLINE.jpg)
-
 - Đến với tỉnh An Giang từ bất kỳ quận huyện nào trong tỉnh hỏi đến thương hiệu thầy Đông Y Đỗ Thái Nam là ai thì sẽ được chỉ dẫn xuống huyện Chợ Mới tỉnh An Giang, nơi mà thầy thuốc đặt cơ sở sản xuất và điều trị các bệnh về bao tử, viêm xoang, viêm mũi dị ứng, Hồi Xuân Hoàn, hỗ trợ điều trị bệnh viêm khớp cấp và mãn tính...từ những năm 1975.
 - Thường những bệnh nhân đã sử dụng thuốc do [luong y do thai nam](https://medium.com/@luongydothainam/luong-y-do-thai-nam-f57795333b09) bào chế đã khỏi, nhất là người sống tại khu vực miền Bắc, Miền Trung.. đều giới thiệu lại cho người thân quen bài thuốc gia truyền lâu đời của thầy Nam để lại.
 
@@ -60,7 +58,7 @@ Mẫu bao bì của thuốc trị viêm họng
 Ảnh minh họa học học thuyết ngủ hành.
 ## 5) ĐỊA ĐIỂM PHÂN PHỐI THẢO DƯỢC ĐÔNG Y ĐỖ THÁI NAM:
 - Hiện nay nhà thuốc bán chính tại tỉnh An Giang và TPHCM. Các tỉnh thành khác nhà thuốc hiện chuyển qua bưu điện hoặc qua chành xe tới người tiêu dùng ở khắp 64 tỉnh thành trong cả nước.
-- Hiện có rất nhiều người dùng hỏi Đông Y Đỗ Thái Nam là ai mà có rất nhiều điểm bán. Trả lời: hiện nhà thuốc bán sĩ cho rất nhiều quầy thuốc, người bán buôn mà họ không cho địa chỉ chính xác nên sẽ có rất nhiều giá bán khác nhau tại  các nơi. Do đó người bệnh để mua được giá bán tốt nhất niêm yết của nhà thuốc vui lòng liên hệ Hotline 091.34.34.227.
+- Hiện có rất nhiều người dùng hỏi Đông Y Đỗ Thái Nam là ai mà có rất nhiều điểm bán. Trả lời: hiện nhà thuốc bán sĩ cho rất nhiều quầy thuốc, người bán buôn mà họ không cho địa chỉ chính xác nên sẽ có rất nhiều giá bán khác nhau tại  các nơi. Do đó người bệnh để mua được giá bán tốt nhất niêm yết của nhà thuốc vui lòng liên hệ Hotline.
 ## 6) HƯỚNG DẪN MUA VÀ NHẬN THUỐC THẢO DƯỢC:
 - Vì lý do quản lý, chi phí vận hành, khả năng tư vấn bệnh cho người bệnh nên hiện tại thuốc gia truyền Đỗ Thái Nam chỉ có hai chi nhánh: 1 tại An Giang và 1 tại TPHCM.
 - Các địa chỉ bán sĩ của nhà thuốc hiện nay khả năng tư vấn về bệnh học, triệu chứng, cách sử dụng còn rất kém nên không thể cho đăng ký bán được.
@@ -68,4 +66,3 @@ Mẫu bao bì của thuốc trị viêm họng
 . Qua bưu điện có 2 cách: 1 là khách hàng chuyền tiền trước, 2 là bưu điện giao hàng thu tiền ( khách hàng trả thêm phí COD)
 ## THÔNG TIN LIÊN HỆ NHÀ THUỐC:
 - Để biết thêm thông tin nhà thuốc [đông y đỗ thái nam](http://dongydothainam.com/) quý khách vui lòng truy cập web site chính của nhà thuốc để biết rõ từng loại thảo dược đang bán và lưu hành trên thị trường bên dưới. Cần tư vấn từ xa, nhất là các khách hàng ngoài khu vực chi nhánh vui lòng liên hệ Hotline tư vấn từ  08 – 20 h mỗi ngày trừ ngày lễ tết.
-![địa chỉ nơi ở của lương y đỗ thái nam](http://dongydothainam.com/wp-content/uploads/2017/11/diachi.jpg)
